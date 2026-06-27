@@ -1,0 +1,233 @@
+:root {
+    /* Cores principais */
+    --color-primary: #42d9f5;
+    --color-primary-dark: #32d9ff;
+    --color-secondary: #ff6f61;
+    --color-accent: #b8df5a;
+
+    /* Fundo */
+    --color-bg: #08152f;
+    --color-bg-secondary: #101f46;
+    --color-bg-card: #12234c;
+    --color-bg-footer: #061126;
+
+    /* Texto */
+    --color-text: #ffffff;
+    --color-text-light: #d8d8d8;
+    --color-text-muted: #dddddd;
+
+    /* Overlay do banner */
+    --overlay-light: rgba(6, 12, 32, .88);
+    --overlay-dark: rgba(6, 12, 32, .92);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    height: 100vh;
+    background:
+        linear-gradient(var(--overlay-light), var(--overlay-dark)),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 60px;
+    align-items: center;
+}
+
+.logo {
+    margin-bottom: 100px;
+    /* background-color: var(--color-bg-logo); */
+    background-image: linear-gradient(to bottom right, #F25824, #FAAC16);
+    border-radius: 15px;
+}
+
+.logo span {
+    color: var(--color-accent);
+}
+
+.subtitle {
+    font-size: 22px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 12px 0;
+    color: var(--color-text-light);
+}
+
+.cta {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 16px 35px;
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 40px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.info {
+    background: var(--color-bg-secondary);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid var(--color-primary-dark);
+}
+
+.info h2 {
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+section {
+    padding: 90px 0;
+}
+
+.title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 60px;
+    color: var(--color-primary);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.item {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    background: var(--color-bg-card);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.hour {
+    background: var(--color-primary);
+    color: var(--color-bg);
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    min-width: 130px;
+    text-align: center;
+}
+
+.speakers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+.card {
+    background: var(--color-bg-card);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+.topic {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--color-accent);
+}
+
+footer {
+    background: var(--color-bg-footer);
+    padding: 80px 0;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin-bottom: 30px;
+    color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        margin-bottom: 100px;
+        /* background-color: var(--color-bg-logo); */
+        border-radius: 15px;
+        background-image: linear-gradient(to bottom right, #F25824, #FAAC16);
+    }
+
+    .logo img {
+        width: 90vw;
+    }
+
+    header {
+        height: auto;
+        padding: 80px 0;
+    }
+}
